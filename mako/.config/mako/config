@@ -1,0 +1,12 @@
+anchor=top-right
+background-color=#1E1E1EF2
+border-color=#FFFFFF1A
+border-radius=4
+border-size=1
+default-timeout=5000
+font=JetBrainsMonoNL Nerd Font 12
+icons=1
+max-visible=5
+padding=12
+text-color=#FFFFFF
+width=350
