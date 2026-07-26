@@ -1,0 +1,63 @@
+// Chimera Linux package list (generated from list.txt)
+// Lines starting with // are unavailable in the Chimera repos.
+// Where an equivalent exists, it is uncommented directly below the original.
+
+// atlauncher
+// bibata-cursors
+bibata-cursor
+brightnessctl
+btop
+// bun
+cowsay
+curl
+eza
+fastfetch
+ffmpeg
+// fortune
+fzf
+// gh
+github-cli
+git
+gnome-boxes
+go
+haruna
+// helium
+// hypridle
+// hyprland
+// hyprlock
+kitty
+// localsend
+mako
+nautilus
+neovim
+// nerd-fonts.jetbrains-mono
+fonts-nerd-jetbrains-mono
+// networkmanagerapplet
+network-manager-applet
+nodejs
+// noto-fonts
+fonts-noto
+// noto-fonts-color-emoji
+fonts-noto-emoji-ttf
+// opencode
+pavucontrol
+// pnpm
+prismlauncher
+// steam
+swaybg
+// t3code
+// tor-browser
+// transmission_4-gtk
+transmission-gtk
+unzip
+// vicinae
+vim
+// vscode
+waybar
+// wget
+wget2
+wl-clipboard
+wofi
+// zed-editor
+zoxide
+zsh
